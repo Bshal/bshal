@@ -1,21 +1,12 @@
-### <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="20px" height="20px"> Hi there! Glad you stopped by!
+<h1>Bishal Chettri</h1>
 
-My Current Tech Stack ↓
+<p>The next cloud is already on your desk. Building <a href="https://dende.cloud">Dende</a> to put it to work. Founder of <a href="https://hyperburb.com">Hyperburb</a>, a virtual Silicon Valley, <a href="https://www.kothaa.in">Kothaa</a> and <a href="https://booo.social">booo</a>.</p>
 
-✅  ReactJS, NextJS
+<p><a href="https://x.com/bfox_98">X / Twitter</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@bshal/snapdb">npm</a></p>
 
-✅  NodeJS, Go, Python
+<h2>Products</h2>
 
-✅  Serverless, Microservice
-
-✅  Rest API, GraphQL
-
-✅  MongoDB, DynamoDB, Redis
-
-
-## My Latest Blog Posts 👇
-
-<!-- HASHNODE_BLOG:START -->
-<p align="left"><a href="https://vortexx.hashnode.dev/singleton-pattern-a-comprehensive-guide" title="Singleton Pattern: A Comprehensive Guide"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1717323103866/dd7bdef5-63bf-452c-8302-93852fcbc57d.png" alt="Singleton Pattern: A Comprehensive Guide" width="300px" align="left" /></a><a href="https://vortexx.hashnode.dev/singleton-pattern-a-comprehensive-guide" title="Singleton Pattern: A Comprehensive Guide"><strong>Singleton Pattern: A Comprehensive Guide</strong></a><div><strong>June 2, 2024</strong></div><br/>The Singleton pattern is a design pattern that restricts the instantiation of a class to one single instance. This pattern ensures that there is a single instance of a class and provides a global point of access to it. The Singleton pattern is partic...</p><br/><br/>
-
-<!-- HASHNODE_BLOG:END -->
+<p><a href="https://dende.cloud"><img src="pills/dende.svg" width="100%" alt="Dende: Turns the computers you own into your own cloud"></a>
+<a href="https://hyperburb.com"><img src="pills/hyperburb.svg" width="100%" alt="Hyperburb: A 3D city where startups rent buildings"></a>
+<a href="https://booo.social"><img src="pills/booo.svg" width="100%" alt="booo: See how your friends see you, anonymously"></a>
+<a href="https://www.kothaa.in"><img src="pills/kothaa.svg" width="100%" alt="Kothaa: Anonymous chat with strangers near you"></a></p>
