@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 66" width="880" height="66" role="img" aria-label="Kothaa: Anonymous chat with strangers near you. kothaa.in">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:15px;font-weight:600;fill:#1f2328}.d{font-size:13px;fill:#59636e}.l{font-size:14px;fill:#1f2328}@media(max-width:560px){.d{display:none}.t{font-size:31px;transform:translateY(14px)}.l{font-size:28px;transform:translateY(5px)}}</style>
+<clipPath id="c"><circle cx="30" cy="29" r="19"/></clipPath>
+<rect x=".5" y=".5" width="879" height="57" rx="28.5" fill="#f6f8fa" stroke="#d1d9e0"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzBCMEIwRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUuMiAzLjYpIHNjYWxlKDAuMikiPgogICAgPHBhdGggZD0iTTUzIDhDNzggOCA5MiAyNyA5MiA1MlY5MVE5MiAxMDEgODQgOTkuNVE3OC41IDk2IDc0LjUgMTAwLjVRNjggMTA3LjUgNjEuNSAxMDAuNVE1NyA5NiA1Mi41IDEwMC41UTQ2IDEwNy41IDM5LjUgMTAwLjVRMzUuNSA5NiAzMCA5OS41UTE0IDEwMyAxNCA5MVY1MkMxNCAyNyAyOCA4IDUzIDhaIiBmaWxsPSIjZmZmIi8+CiAgICA8ZWxsaXBzZSBjeD0iMzgiIGN5PSI1MyIgcng9IjExIiByeT0iMTMiIGZpbGw9IiMwQjBCMEYiLz4KICAgIDxlbGxpcHNlIGN4PSI2OCIgY3k9IjUzIiByeD0iMTEiIHJ5PSIxMyIgZmlsbD0iIzBCMEIwRiIvPgogICAgPGNpcmNsZSBjeD0iNDIiIGN5PSI0OCIgcj0iNC4yIiBmaWxsPSIjZmZmIi8+CiAgICA8Y2lyY2xlIGN4PSI3MiIgY3k9IjQ4IiByPSI0LjIiIGZpbGw9IiNmZmYiLz4KICAgIDxlbGxpcHNlIGN4PSIyNiIgY3k9IjcyIiByeD0iOCIgcnk9IjUiIGZpbGw9IiNGRjlEQkQiLz4KICAgIDxlbGxpcHNlIGN4PSI4MCIgY3k9IjcyIiByeD0iOCIgcnk9IjUiIGZpbGw9IiNGRjlEQkQiLz4KICA8L2c+Cjwvc3ZnPgo=" x="11" y="10" width="38" height="38" clip-path="url(#c)"/>
+<circle cx="30" cy="29" r="19" fill="none" stroke="#d1d9e0"/>
+<text class="t" x="62" y="26">Kothaa</text>
+<text class="d" x="62" y="44">Anonymous chat with strangers near you</text>
+<text class="l" x="856" y="34" text-anchor="end">kothaa.in ↗</text>
+</svg>

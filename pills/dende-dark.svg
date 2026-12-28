@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 66" width="880" height="66" role="img" aria-label="Dende: Turns the computers you own into your own cloud. dende.cloud">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:15px;font-weight:600;fill:#f0f6fc}.d{font-size:13px;fill:#9198a1}.l{font-size:14px;fill:#d1d7e0}@media(max-width:560px){.d{display:none}.t{font-size:31px;transform:translateY(14px)}.l{font-size:28px;transform:translateY(5px)}}</style>
+<clipPath id="c"><circle cx="30" cy="29" r="19"/></clipPath>
+<rect x=".5" y=".5" width="879" height="57" rx="28.5" fill="#151b23" stroke="#3d444d"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzBhMGEwYSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2IDE2KSByb3RhdGUoNDUpIHRyYW5zbGF0ZSgtMTYgLTE2KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjdmN2Y3IiBzdHJva2Utd2lkdGg9IjEuNTUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI4LjUiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+PHJlY3QgeD0iMTcuNSIgeT0iNiIgd2lkdGg9IjguNSIgaGVpZ2h0PSI4LjUiIHJ4PSIxLjgiLz48cmVjdCB4PSI2IiB5PSIxNy41IiB3aWR0aD0iOC41IiBoZWlnaHQ9IjguNSIgcng9IjEuOCIvPjxyZWN0IHg9IjE3LjUiIHk9IjE3LjUiIHdpZHRoPSI4LjUiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+PC9nPjwvc3ZnPg==" x="11" y="10" width="38" height="38" clip-path="url(#c)"/>
+<circle cx="30" cy="29" r="19" fill="none" stroke="#3d444d"/>
+<text class="t" x="62" y="26">Dende</text>
+<text class="d" x="62" y="44">Turns the computers you own into your own cloud</text>
+<text class="l" x="856" y="34" text-anchor="end">dende.cloud ↗</text>
+</svg>
